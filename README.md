@@ -444,6 +444,7 @@ A curated list of AWESOME blogs, videos, tutorials, code, tools, scripts. Anythi
 - [AzGovViz](https://github.com/JulianHayward/Azure-MG-Sub-Governance-Reporting)
 - [Azure Policy Intellisense](https://marketplace.visualstudio.com/items?itemName=justin-grote.azure-policy-intellisense)
 - [Azure Policy and Governance Pipelines Tasks](https://marketplace.visualstudio.com/items?itemName=razorspoint.rp-build-release-azurepolicy)
+- [Bylaw: a PowerShell DSL for Azure Policy authoring](https://github.com/markwragg/PowerShell-Bylaw)
 - [Cloud Guardrails](https://cloud-guardrails.readthedocs.io/en/latest/)
 - [Search and find Azure Policy Aliases](https://policyalias.mats.codes)
 
